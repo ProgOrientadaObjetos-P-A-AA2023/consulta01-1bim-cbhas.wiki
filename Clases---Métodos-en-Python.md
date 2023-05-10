@@ -3,6 +3,7 @@ Una clase en Python es una estructura de programación que permite definir un co
 
 **Sintaxis de definición de clases**
 La forma más sencilla de definición de una clase se ve así:
+
 `class ClassName:`
     `<statement-1>`
     `.`
