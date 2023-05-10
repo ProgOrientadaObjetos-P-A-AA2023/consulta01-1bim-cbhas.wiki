@@ -5,7 +5,7 @@ Una clase en Python es una estructura de programación que permite definir un co
 La forma más sencilla de definición de una clase se ve así:
 
 `class ClassName:
-    <statement-1>
+       <statement-1>
     .
     .
     .
