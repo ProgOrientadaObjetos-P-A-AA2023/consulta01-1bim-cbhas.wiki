@@ -4,12 +4,12 @@ Una clase en Python es una estructura de programación que permite definir un co
 **Sintaxis de definición de clases**
 La forma más sencilla de definición de una clase se ve así:
 
-`class ClassName:
-       <statement-1>
+class ClassName:
+    <statement-1>
     .
     .
     .
-    <statement-N>`
+    <statement-N>
 
 Las definiciones de clases, al igual que las definiciones de funciones (instrucciones [def](https://docs.python.org/es/3/reference/compound_stmts.html#def)) deben ejecutarse antes de que tengan efecto alguno. (Es concebible poner una definición de clase dentro de una rama de un [if](https://docs.python.org/es/3/reference/compound_stmts.html#if), o dentro de una función.)
 
