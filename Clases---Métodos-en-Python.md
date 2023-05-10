@@ -1,23 +1,27 @@
 ### **¿Qué es una clase en Python?**
 Una clase en Python es una estructura de programación que permite definir un conjunto de métodos y atributos que describen un objeto o entidad. Las clases son un concepto fundamental en la programación orientada a objetos, que se utilizan para modelar entidades del mundo real o abstracto en un programa de computadora.
 
-### **Sintaxis de definición de clases**
-La forma más sencilla de definición de una clase se ve así:
 
-class ClassName:
-    <statement-1>
-    .
-    .
-    .
-    <statement-N>
+### **¿Para qué sirven las clases en Python?**
+Una clase define una plantilla o molde para crear objetos, los cuales son instancias de esa clase. Los objetos creados a partir de una clase tienen las mismas propiedades y comportamientos definidos por la clase, pero pueden tener valores diferentes para los atributos que se definen en la clase.
 
-Las definiciones de clases, al igual que las definiciones de funciones (instrucciones [def](https://docs.python.org/es/3/reference/compound_stmts.html#def)) deben ejecutarse antes de que tengan efecto alguno. (Es concebible poner una definición de clase dentro de una rama de un [if](https://docs.python.org/es/3/reference/compound_stmts.html#if), o dentro de una función.)
+En Python, una clase se define mediante la palabra clave «class», seguida del nombre de la clase y dos puntos (:) y luego el cuerpo de la clase. El cuerpo de la clase contiene definiciones de métodos y atributos, que pueden ser públicos o privados según su acceso.
+
+### **Ventajas y desventajas del uso de las clases en Python**
+*Ventajas:**
+* Reutilización de código
+* Encapsulación
+* Modularidad
+* Polimorfismo
+
+**Desventajas:**
+* Sobrecarga de complejidad
+* Curva de aprendizaje
+* Uso innecesario
 
 
+**Bibliografía:**
 
+Londoño, P. (2023, 26 abril). Qué son las clases en Python, para qué sirven y cómo funcionan. HubSpot. https://blog.hubspot.es/website/clases-python#:~:text=Una%20clase%20en%20Python%20es,en%20un%20programa%20de%20computadora.
 
-
-
-
-9. Clases. (s. f.). Python documentation. https://docs.python.org/es/3/tutorial/classes.html
-
+El tutorial de Python. (s. f.). Python documentation. https://docs.python.org/es/3/tutorial/index.html
