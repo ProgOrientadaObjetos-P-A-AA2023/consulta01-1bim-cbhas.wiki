@@ -22,6 +22,6 @@ En Python, una clase se define mediante la palabra clave «class», seguida del 
 
 **Bibliografía:**
 
-Londoño, P. (2023, 26 abril). Qué son las clases en Python, para qué sirven y cómo funcionan. HubSpot. https://blog.hubspot.es/website/clasespython#:~:text=Una%20clase%20en%20Python%20es,en%20un%20programa%20de%20computadora.
+Londoño, P. (2023, 26 abril). Qué son las clases en Python, para qué sirven y cómo funcionan. HubSpot. https://blog.hubspot.es/website/clases-python
 
 El tutorial de Python. (s. f.). Python documentation. https://docs.python.org/es/3/tutorial/index.html
