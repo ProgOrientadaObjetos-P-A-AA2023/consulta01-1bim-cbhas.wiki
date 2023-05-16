@@ -14,7 +14,7 @@
 
 - Esto significa que no es necesario pasar explícitamente el objeto como un argumento al llamar a un método, ya que se pasa automáticamente. Python se encarga de esa parte por ti.
 
-**Bibliografía:**
+**Referencias:**
 
      J2logo. (2022, 16 enero). Programación orientada a objetos (POO) en Python. J2LOGO. https://bit.ly/3BtCTpQ
 
