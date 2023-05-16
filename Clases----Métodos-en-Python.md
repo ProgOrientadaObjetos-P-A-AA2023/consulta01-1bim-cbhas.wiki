@@ -22,7 +22,7 @@
 * Uso innecesario
 
 
-**Bibliografía:**
+**Referencias:**
 
      Londoño, P. (2023, 26 abril). Qué son las clases en Python, para qué sirven y cómo funcionan. HubSpot. https://bit.ly/3Mxzmgk
 
