@@ -20,7 +20,7 @@ class MiClase:
 objeto = MiClase(valor1, valor2)
 ```
 
-**Bibliografía:**
+**Referencias:**
 
      KeepCoding, R. (2022, 27 junio). Cómo definir un constructor en Python. KeepCoding Bootcamps. https://bit.ly/3McMje6
 
